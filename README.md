@@ -1,4 +1,4 @@
-![Header](./Header.png)
+![Makram Ibrahim — Frontend Developer](./Header.png)
 
 <p align="center">
   💻 Frontend Developer | 🧠 Lifelong Learner | ⚡ Performance Enthusiast
@@ -48,11 +48,28 @@ I enjoy building things that solve real-world problems and collaborating on open
 ![SEO](https://img.shields.io/badge/-SEO_Basics-34A853?style=for-the-badge&logo=google&logoColor=white)
 ![Code Splitting](https://img.shields.io/badge/-Code_Splitting-000000?style=for-the-badge&logo=webpack&logoColor=white)
 ![Lazy Loading](https://img.shields.io/badge/-Lazy_Loading-0A66C2?style=for-the-badge&logo=react&logoColor=white)
+
+---
+
+### 📂 Featured Projects
+
+| Project | Stack |
+| --- | --- |
+| [Summarist](https://github.com/findmakram/summarist) | Next.js, TypeScript, Firebase, Stripe |
+| [Skinstric AI](https://github.com/findmakram/skinstric-ai) | Next.js, TypeScript |
+| [NFT Marketplace](https://github.com/findmakram/nft-marketplace) | React |
+| [My Library](https://github.com/findmakram/my-library) | React |
+| [Ship Handling Calculator](https://github.com/findmakram/ship-handling-calculator) | React Native, Expo |
+| [Portfolio site](https://github.com/findmakram/findmakram.github.io) | HTML, CSS, JavaScript |
+
+---
+
 ### 📫 Connect With Me
 
 - 🌍 Website: [https://findmak.com](https://findmak.com)  
 - 💼 LinkedIn: [linkedin.com/in/mak-ibrahim](https://linkedin.com/in/mak-ibrahim/)  
-- 🧠 Portfolio & case studies available on my site!
+- 🗂️ Portfolio: [findmakram.github.io](https://findmakram.github.io/)
+- 🐙 GitHub: [@findmakram](https://github.com/findmakram)
 
 ---
 
