@@ -50,9 +50,9 @@ I enjoy building things that solve real-world problems and collaborating on open
 ![Lazy Loading](https://img.shields.io/badge/-Lazy_Loading-0A66C2?style=for-the-badge&logo=react&logoColor=white)
 ### 📫 Connect With Me
 
-- 🌍 Website: [https://findmak.com](https://findmak.com)  
+- 🌍 Website: [findmak.com](https://findmak.com)  
 - 💼 LinkedIn: [linkedin.com/in/mak-ibrahim](https://linkedin.com/in/mak-ibrahim/)  
-- 🧠 Portfolio & case studies available on my site!
+- 🧠 Portfolio & case studies: [findmakram.github.io](https://findmakram.github.io)
 
 ---
 
